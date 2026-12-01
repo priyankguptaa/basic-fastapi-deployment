@@ -19,5 +19,5 @@ def about():
 @app.get("/hello/{name}")
 def hello(name:str):
     return{
-        "messages":f"hello {name} !"
+        "message":f"Hello {name}!"
     }
