@@ -4,7 +4,10 @@ app = FastAPI()
 
 @app.get("/")
 def home():
-    return{"message":"my applcation is live"}
+    return{
+        "message": "Hello! I have updated my live application!",
+        "version": "2.0"
+        }
 
 @app.get("/about")
 def about():
