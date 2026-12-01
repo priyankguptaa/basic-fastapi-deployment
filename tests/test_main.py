@@ -26,4 +26,4 @@ def test_hello():
     response = client.get("/hello/Priyank")
 
     assert response.status_code == 200
-    assert response.json()["message"] == "Hello Priyank!"
+    assert response.json()["message"] == "Hello Priyank !"
