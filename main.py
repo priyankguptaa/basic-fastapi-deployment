@@ -6,7 +6,7 @@ app = FastAPI()
 def home():
     return{
         "message": "automatic deployment is working",
-        "version": "3.0"
+        "version": "4.0"
         }
 
 @app.get("/about")
